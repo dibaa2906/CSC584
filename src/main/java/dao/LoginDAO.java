@@ -116,7 +116,7 @@ public class LoginDAO {
                 // Check password based on user role
                 boolean passwordMatch;
 
-                if ("admin".equals(role)) {
+                if ("admin".equals(role)|| "organizer".equals(role)) {
 
                     // Plain password for local demo only
                     passwordMatch = password.equals(storedPassword);

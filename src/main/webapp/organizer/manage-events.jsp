@@ -45,7 +45,7 @@
         <nav>
             <a href="<%= request.getContextPath() %>/EventServlet?action=dashboard">Dashboard</a> |
             <a href="<%= request.getContextPath() %>/EventServlet?action=list">Manage Events</a> |
-            <a href="<%= request.getContextPath() %>/organizer/attendance.jsp">Participants</a> |
+            <a href="<%= request.getContextPath() %>/AttendanceServlet">Participants</a> |
             <a href="<%= request.getContextPath() %>/LogoutServlet">Logout</a>
         </nav>
         <hr />
@@ -122,7 +122,7 @@
                         <td align="center"><%= ev.getParticipantLimit() %></td>
                         <td><%= escapeHtml(status) %></td>
                         <td>
-                            <a href="<%= request.getContextPath() %>/organizer/attendance.jsp?id=<%= escapeHtml(ev.getEventID()) %>">View Participants</a> |
+                            <a href="<%= request.getContextPath() %>/AttendanceServlet?eventID=<%= escapeHtml(ev.getEventID()) %>">View Participants</a> |
                             <a href="<%= request.getContextPath() %>/EventServlet?action=edit&amp;id=<%= escapeHtml(ev.getEventID()) %>">Edit</a> |
                             <% if (isClosed) { %>
                                 <button type="button" disabled><%= escapeHtml(status) %></button>

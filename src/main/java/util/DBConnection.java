@@ -14,7 +14,7 @@ public class DBConnection {
             InitialContext context = new InitialContext();
 
             DataSource dataSource = (DataSource)
-                    context.lookup("jdbc/smartcampus");
+                    context.lookup("java:app/jdbc/smartcampus");
 
             return dataSource.getConnection();
 
