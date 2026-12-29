@@ -76,8 +76,8 @@ public class LoginServlet extends HttpServlet {
             } else if ("organizer".equals(role)) {
 
                 response.sendRedirect(request.getContextPath()
-                        + "/organizer/organizer-dashboard.html");
-
+                        + "/EventServlet?action=dashboard");
+                
             } else if ("admin".equals(role)) {
 
                 response.sendRedirect(request.getContextPath()
